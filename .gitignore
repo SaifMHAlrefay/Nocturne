@@ -1,0 +1,33 @@
+# Unreal Engine: everything the editor builds or caches. None of it is needed to open the project.
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.VC.db
+*.opensdf
+*.sdf
+*.xcworkspace
+
+# The imported kit. The first-run setup rebuilds all of it from SourceAssets.
+Content/Nocturne/
+Content/Collections/
+Content/Developers/
+
+# Python caches, Blender backups, OS litter
+__pycache__/
+*.pyc
+*.blend1
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Never commit credentials
+.env
+*.pem
+*.key
